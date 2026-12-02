@@ -1,6 +1,6 @@
 # Game Brief — Chronics of Lunara
 
-> **Versão:** 0.2.0 · **Data:** 2026-11-25 · **Status:** Em revisão, aguardando aprovação · **Fonte:** [GDD parcial v1.19](GDD-Chronics-of-Lunara-parcial.md)
+> **Versão:** 0.5.0 · **Data:** 2026-12-02 · **Status:** Em revisão, aguardando aprovação · **Fonte:** [GDD parcial v1.22](GDD-Chronics-of-Lunara-parcial.md)
 
 ## Conceito
 
@@ -10,7 +10,7 @@
 
 - **Público:** 13–20 anos, fãs de jogos indie narrativos, puzzles e RPG; classificação indicativa pretendida **14+**, sujeita à revisão do conteúdo final.
 - **Demo:** gratuita, desktop web em 16:9, Capítulo 1 com **1 puzzle, 2 combates** e duração-alvo de **15 min**; publicação prevista no itch.io. Controles-alvo: teclado, mouse e gamepad.
-- **Jogo completo:** premium para desktop, via itch.io e/ou Steam; wrapper Tauri ou Electron ainda não decidido. Mobile não entra no MVP.
+- **Jogo completo:** Premium de compra única para desktop; expansões/DLCs pagos planejados; uso pessoal vinculado à plataforma/conta da loja; cada DLC exige o jogo-base na mesma loja/conta. Distribuição via itch.io e/ou Steam; wrapper Tauri ou Electron ainda não decidido. EULA, conteúdo/forma de venda de cada DLC e bundles ainda pendentes. Mobile não entra no MVP.
 
 ## Pilares propostos — [SUPOSIÇÃO], sujeitos à sua aprovação
 
@@ -29,7 +29,7 @@
 
 ## Restrições, riscos e próximos alinhamentos
 
-- **Produção:** uma pessoa em dedicação integral; **sem prazo de lançamento definido**. Roadmap por marcos e critérios de saída, não por datas inventadas. Stack-alvo: React + Phaser + TypeScript + Vite; origem e licenças dos assets ainda **[PENDENTE]**. A imagem de *OneShot* anexada serve apenas como referência de perspectiva, não como asset.
+- **Produção e direitos:** uma pessoa em dedicação integral; **sem prazo de lançamento definido**. Modelo de jogo comercial proprietário escolhido: nenhuma licença aberta para código, documentação ou assets próprios; EULA ainda pendente. Stack-alvo: React + Phaser + TypeScript + Vite; assets serão criados pelo responsável do projeto ou com assistência de IA; ferramentas, termos de uso comercial e origem/registro por asset ainda **[PENDENTE]**. A captura de *OneShot* é apenas referência de perspectiva, não asset do jogo; o responsável pelo projeto declara deter seus direitos e autorizar redistribuição comercial.
 - **[DECIDIDO]** A demo é um prólogo para despertar curiosidade: não precisa testar as mecânicas jogáveis do Hat. **[RISCO]** O interesse em continuar após o encontro final ainda precisa ser observado em playtest; dicas e Análise serão testadas posteriormente no jogo completo.
 - **[RISCO]** O surgimento aleatório pode gerar mais de 2 combates ou estender a sessão além de 15 min. **[PENDENTE]** Regra de limite de encontros e ritmo. **[SUPOSIÇÃO]** Medir o alvo como mediana da primeira jogada; confirmar o método.
 - **[PENDENTE]** Tipo do puzzle, inimigos, roteiro do encontro, paleta, áudio, HP máximo, estado restaurado no checkpoint, ações da demo e medição do tempo. Essas lacunas não são requisitos aprovados.

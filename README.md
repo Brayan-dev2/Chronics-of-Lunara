@@ -12,8 +12,8 @@ Este repositório contém **documentação e uma imagem de referência**, mas **
 
 | Documento | O que contém | Estado |
 |---|---|---|
-| [Game Brief](Game-Brief-Chronics-of-Lunara.md) | Conceito, recorte da demo, pilares propostos e riscos | **v0.2.0 — em revisão; não aprovado** |
-| [GDD parcial](GDD-Chronics-of-Lunara-parcial.md) | Decisões de design, requisitos rastreáveis e questões em aberto | **v1.19 — Discovery em andamento; não é o GDD final** |
+| [Game Brief](Game-Brief-Chronics-of-Lunara.md) | Conceito, recorte da demo, pilares propostos e riscos | **v0.5.0 — em revisão; não aprovado** |
+| [GDD parcial](GDD-Chronics-of-Lunara-parcial.md) | Decisões de design, requisitos rastreáveis e questões em aberto | **v1.22 — Discovery em andamento; não é o GDD final** |
 
 O [índice em `docs/readme.md`](docs/readme.md) reúne o escopo da demo, o registro de decisões, o roadmap preliminar e o inventário de assets e direitos.
 
@@ -32,10 +32,10 @@ React, Phaser 3, TypeScript em modo strict e Vite; Zustand para estado da interf
 
 ## Pontos ainda em definição
 
-O tipo do puzzle da demo, os tipos de inimigos, as ações disponíveis nos dois combates, como limitar encontros aleatórios, as regras de checkpoint, a paleta e o áudio ainda precisam de especificação. Consulte o [GDD parcial](GDD-Chronics-of-Lunara-parcial.md) para o histórico das decisões e o registro completo das pendências.
+O tipo do puzzle da demo, os tipos de inimigos, as ações disponíveis nos dois combates, como limitar encontros aleatórios, as regras de checkpoint, a paleta e o áudio ainda precisam de especificação. Os assets serão criados pelo responsável ou com assistência de IA; ferramentas, termos comerciais das saídas e registros individuais ainda não foram definidos. Consulte o [GDD parcial](GDD-Chronics-of-Lunara-parcial.md) para o histórico das decisões e o registro completo das pendências.
 
 ## Referências, assets e licença
 
-*OneShot* é referência **apenas de perspectiva**. A captura em `uploads/image-1.png` é uma imagem de terceiro usada como referência, **não um asset do jogo**; sua permissão de redistribuição deve ser verificada antes de mantê-la em um repositório público. O projeto não deve reutilizar personagens, tiles ou imagens de terceiros sem licença compatível.
+*OneShot* é referência **apenas de perspectiva**. A captura em `uploads/image-1.png` é usada como referência e **não está selecionada como asset do jogo**. O responsável pelo projeto declarou que detém os direitos da imagem e que a autorização cobre a publicação no GitHub e a redistribuição comercial. O registro dessa declaração está em [Assets e direitos](docs/ASSETS-E-DIREITOS.md). Materiais de terceiros usados no produto ainda deverão ter suas próprias licenças verificadas.
 
-**Licença do repositório ainda não definida.** Ser público no GitHub não concede, por si só, permissão para reutilizar código, documentação, imagens ou áudio. Código e assets poderão ter licenças distintas; a escolha cabe à pessoa responsável pelo projeto.
+**Modelo escolhido: jogo comercial proprietário.** O jogo completo será Premium de compra única e expansões/DLCs serão pagas; preços, bundles e termos ainda serão definidos. Nenhuma licença aberta foi concedida para código, documentação ou assets próprios; ainda não foi criado um arquivo `LICENSE`. A EULA/termos para compradores serão preparados antes da venda. A publicação do repositório não transforma materiais de terceiros em assets próprios.

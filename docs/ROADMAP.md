@@ -1,6 +1,6 @@
 # Roadmap preliminar
 
-> **Estado:** [SUPOSIÇÃO] — proposta de planejamento, **não aprovada** · **Data:** 2026-12-02 · **Fonte:** [GDD parcial v1.19](../GDD-Chronics-of-Lunara-parcial.md)
+> **Estado:** [SUPOSIÇÃO] — proposta de planejamento, **não aprovada** · **Data:** 2026-12-02 · **Fonte:** [GDD parcial v1.22](../GDD-Chronics-of-Lunara-parcial.md)
 
 A demo é um prólogo desktop web de **15 min**, com **1 puzzle e 2 combates**, terminando no encontro com o Hat. O projeto tem uma pessoa em dedicação integral e **nenhuma data de lançamento definida**. Portanto, os marcos abaixo descrevem **ordem e critérios de saída**, não semanas, orçamento ou promessas de release.
 

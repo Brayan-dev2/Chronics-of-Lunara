@@ -1,6 +1,6 @@
 # Decisões e pendências
 
-> **Atualizado em:** 2026-12-02 · **Fonte:** [GDD parcial v1.19](../GDD-Chronics-of-Lunara-parcial.md) e [Game Brief v0.2.0](../Game-Brief-Chronics-of-Lunara.md) · **Registro de apoio, não substitui o GDD**
+> **Atualizado em:** 2026-12-02 · **Fonte:** [GDD parcial v1.22](../GDD-Chronics-of-Lunara-parcial.md) e [Game Brief v0.5.0](../Game-Brief-Chronics-of-Lunara.md) · **Registro de apoio, não substitui o GDD**
 
 O **Game Brief ainda não foi aprovado**. Use este arquivo para localizar decisões e questões abertas; se houver divergência, o GDD parcial e a confirmação explícita da pessoa responsável pelo projeto prevalecem. Não transforme um item `[SUPOSIÇÃO]` ou `[PENDENTE]` em requisito confirmado por conveniência.
 
@@ -16,6 +16,8 @@ O **Game Brief ainda não foi aprovado**. Use este arquivo para localizar decis�
 | Hat | Dicas, Análise, menu de meta-puzzles e quarta parede jogável entram no **jogo completo**, não na demo | `REQ-F-002` a `REQ-F-004`, `REQ-F-021` |
 | Produto | Demo prevista para itch.io; jogo completo premium para desktop, sem anúncios ou mobile no MVP | GDD §§ 1.3, 8.1–8.3 |
 | Produção | Uma pessoa em dedicação integral; **sem prazo de lançamento definido** | GDD § 9.1 |
+| Direitos/licença | Modelo comercial proprietário, sem licença aberta para materiais próprios. Jogo-base Premium de compra única com uso pessoal vinculado à loja; DLC paga exige jogo-base na mesma loja/conta. Direitos comerciais da captura de referência declarados pelo titular. | GDD §§ 8.1–8.2, REQ-F-022 e 13.C; `docs/ASSETS-E-DIREITOS.md` |
+| Criação de assets | Produzidos pelo responsável do projeto ou com assistência de IA; verificar termos de cada ferramenta, saídas e insumos antes da distribuição comercial. | GDD §§ 5.4, 6.2, 6.4 e 13.C; `docs/ASSETS-E-DIREITOS.md` |
 
 A **Análise do Hat** no jogo completo custa uma ação de Lunara e concede +40% de dano contra um alvo por 2 turnos ativos, começando no próximo turno de Lunara. A **Defesa** reduz em 50% os ataques de todos os inimigos na fase imediata e na seguinte. Os efeitos não acumulam e podem ser renovados. A disponibilidade da Defesa **na demo** não foi decidida (`REQ-F-011`, `REQ-F-014`).
 
@@ -34,8 +36,8 @@ A **Análise do Hat** no jogo completo custa uma ação de Lunara e concede +40%
 | Conciliar 2 combates da demo com surgimento aleatório e 15% de grupos | Duração, balanceamento e repetição após derrota | Pessoa responsável pelo projeto | Protótipo de encontros |
 | Definir ações de combate da demo, HP/dano e estado do checkpoint | Interface, regras e testes de derrota | Pessoa responsável pelo projeto | Protótipo de combate/save |
 | Medir os 15 min e avaliar curiosidade no encontro final | Critérios de playtest e qualidade | Pessoa responsável pelo projeto | Playtest do vertical slice |
-| Fechar paleta, áudio e origem/licenças dos assets | Direção visual/sonora e publicação | Pessoa responsável pelo projeto | Produção/publicação dos assets |
+| Definir paleta/áudio e registrar ferramenta/termos/insumos de cada asset com IA | Direção visual/sonora e direitos comerciais por arquivo | Pessoa responsável pelo projeto | Antes da geração e distribuição de cada asset |
 | Escolher wrapper desktop e escopo de backend/telemetria | ADRs, privacidade e custos do jogo completo | Pessoa responsável pelo projeto | Arquitetura do jogo completo |
-| Definir licença do repositório e direitos da captura de referência | Redistribuição de arquivos públicos | Pessoa responsável pelo projeto | Divulgação e uso de materiais de terceiros |
+| Redigir EULA/termos do jogo-base e das DLCs | Direitos de uso, requisitos do jogo-base, plataformas, updates e vendas | Pessoa responsável pelo projeto | Antes da venda ou distribuição comercial |
 
 **[RISCO]** O prólogo não testa as habilidades jogáveis do Hat por decisão de produto; o que precisa de validação é se o encontro final desperta interesse em continuar. **[RISCO]** Encontros aleatórios podem aumentar o número de combates ou ultrapassar os 15 min. Os riscos ainda não têm probabilidade/impacto pontuados no GDD parcial.

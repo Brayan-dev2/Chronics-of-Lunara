@@ -1,6 +1,6 @@
 # Escopo da demo — Capítulo 1
 
-> **Estado:** derivado do [GDD parcial v1.19](../GDD-Chronics-of-Lunara-parcial.md) · **Data:** 2026-12-02 · **Não é uma especificação final aprovada**
+> **Estado:** derivado do [GDD parcial v1.22](../GDD-Chronics-of-Lunara-parcial.md) · **Data:** 2026-12-02 · **Não é uma especificação final aprovada**
 
 ## Objetivo e limite
 

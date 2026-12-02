@@ -2,8 +2,8 @@
 
 > **Status:** Parcial — Discovery em andamento; não é o GDD final aprovado.  
 > **Fase registrada:** Fase 1/8 — Blocos A–C concluídos; Bloco D em andamento, com puzzles e combate em turnos parcialmente definidos.  
-> **Versão:** 1.19
-> **Data:** 25/11/2026
+> **Versão:** 1.22
+> **Data:** 02/12/2026
 > **Idioma:** Português (Brasil)  
 > **Framework:** GDD-MODEL-IA v1.0.0
 
@@ -17,6 +17,9 @@ Este documento registra somente as decisões e direções aceitas até o ponto a
 
 | Versão | Data | Alterações |
 |---|---|---|
+| 1.22 | 02/12/2026 | Definida a política de assets futuros: criação pelo responsável do projeto ou com assistência de IA. Registrada a necessidade de arquivar ferramenta/termos, prompts e direitos dos insumos e de validar uso comercial por saída. |
+| 1.21 | 02/12/2026 | Confirmada licença pessoal do jogo-base vinculada à plataforma/conta da loja; cada DLC paga exige o jogo-base na mesma loja/conta. Atualizados §8.2 e REQ-F-022; texto final da EULA continua pendente. |
+| 1.20 | 02/12/2026 | Decidido o modelo comercial proprietário: jogo completo Premium de compra única com expansões/DLCs pagos; sem licença aberta para materiais próprios do repositório. O titular declara deter os direitos da captura de referência e autoriza sua redistribuição comercial. EULA e evidência documental detalhada ainda não anexadas. |
 | 1.19 | 25/11/2026 | Confirmado o recorte da demo como prólogo de curiosidade: 1 puzzle, 2 combates e encontro final com o Hat. Substituída a proposta não aprovada de 2 puzzles; risco de não testar mecânicas do Hat registrado como escolha estratégica com validação adiada. |
 | 1.18 | 25/11/2026 | Confirmadas curiosidade e melancolia como emoções-alvo e encontro com o Hat como encerramento da demo. Mecânicas do Hat (dicas, Análise e fluxo de meta-puzzles vinculado a ele) ficam para o jogo completo; sinalizado o risco de a demo não validar a USP jogável. |
 | 1.17 | 25/11/2026 | Confirmado que a demo do Capítulo 1 terá duração-alvo de 15 min e incluirá puzzles, inimigos e encontros. Quantidades, critério de encerramento e método de medição ainda pendentes à época. |
@@ -85,7 +88,7 @@ A pessoa jogadora controla Lunara, que é subitamente teleportada de sua vida no
 | Público-alvo | 13–20 anos, com foco em fãs de jogos indie narrativos, puzzle e RPG. |
 | ClassInd escolhida | 14+. |
 | Demo | Gratuita no navegador; Capítulo 1 como prólogo de 15 min, com 1 puzzle e 2 combates, encerrando no encontro com o Hat. Foco em despertar curiosidade, com melancolia. Dicas/Análise do Hat só entram depois da demo. Distribuição prevista via itch.io. |
-| Jogo completo | Premium; após o encontro, o Hat acompanha Lunara e suas mecânicas entram em jogo. Distribuição prevista via itch.io e/ou Steam, com wrapper desktop Tauri ou Electron ainda não escolhido. |
+| Jogo completo | Premium por compra única, com expansões/DLCs pagos planejados; licença pessoal vinculada à plataforma/conta da loja; cada DLC exige o jogo-base na mesma loja/conta. Após o encontro, o Hat acompanha Lunara e suas mecânicas entram em jogo. Distribuição prevista via itch.io e/ou Steam; wrapper desktop Tauri ou Electron ainda não escolhido. EULA pendente. |
 | MVP | Sem versão mobile no MVP, conforme direção técnica aceita. |
 
 ### 1.4 Pilares
@@ -296,7 +299,7 @@ Pixel art 2D está confirmada. **[PENDENTE]** Resolução-base/nativa, tamanho d
 
 ### 5.4 Tabela de assets visuais
 
-Nenhum asset visual específico foi selecionado ou aprovado. O inventário `AST-###` será criado após definir estilo e escopo de conteúdo.
+**Política de origem decidida:** assets do projeto serão criados pelo responsável ou com assistência de IA. Nenhum asset visual específico foi selecionado ou aprovado ainda. Ao produzir cada item `AST-###`, registrar autoria, ferramenta/modelo e versão quando aplicável, termos para uso comercial, prompts/insumos relevantes e comprovação de que as entradas podem ser usadas. Não presumir que toda saída de IA tenha automaticamente os mesmos direitos de um asset desenhado manualmente.
 
 ### 5.5 Animações e VFX
 
@@ -314,7 +317,7 @@ Convenções exigidas para o GDD final: `snake_case` e prefixos `spr_`, `bgm_`, 
 
 ### 6.2 SFX e BGM
 
-Nenhuma faixa ou efeito foi selecionado. O inventário futuro deverá usar IDs `SFX-###` e `BGM-##` e documentar os formatos OGG/MP3/M4A, conforme o template.
+Nenhuma faixa ou efeito foi selecionado. A política é criar áudio pelo responsável ou com assistência de IA; para cada faixa/efeito, registrar IDs `SFX-###`/`BGM-##`, ferramenta/termos comerciais quando houver IA, direitos dos insumos e formatos OGG/MP3/M4A, conforme o template.
 
 ### 6.3 Mixagem e reprodução
 
@@ -322,7 +325,7 @@ Nenhuma faixa ou efeito foi selecionado. O inventário futuro deverá usar IDs `
 
 ### 6.4 Licenças
 
-**[PENDENTE]** Fontes de áudio, licenças, créditos, direitos de uso e processo de atribuição.
+Os assets serão produzidos pelo responsável ou com assistência de IA. **[PENDENTE]** Ferramentas/serviços a utilizar, termos comerciais aplicáveis a cada saída, direitos de insumos, créditos e processo de atribuição; registrar evidências para cada material antes da distribuição.
 
 ## 7. Arquitetura Técnica (React + Phaser)
 
@@ -438,13 +441,14 @@ O GDD final deverá tratar CSP, LGPD, GDPR e COPPA. **[PENDENTE]** Dados pessoai
 
 ### 8.1 Modelo comercial
 
-Modelo comercial confirmado: **Opção A** — demo web gratuita do Capítulo 1 + jogo completo Premium. A experiência não terá anúncios nem dark patterns.
+Modelo comercial confirmado: demo web gratuita do Capítulo 1 + jogo completo Premium vendido por compra única; expansões/DLCs pagos integram a estratégia do produto. A experiência não terá anúncios nem dark patterns. Licença de uso para compradores e condições jurídicas de cada DLC ainda serão redigidas.
 
 ### 8.2 Ofertas e preços
 
 - Demo: gratuita.
-- Jogo completo: Premium.
-- **[PENDENTE]** Preço, moeda, política de desconto, bundles e conteúdo incluído em cada edição.
+- Jogo completo: Premium por compra única.
+- Expansões/DLCs: conteúdo pago previsto; cada DLC exige o jogo-base na mesma plataforma/conta da loja.
+- **[PENDENTE]** Venda avulsa versus bundles, preço, moeda, descontos, conteúdo de cada DLC/edição, termos de acesso e redação da EULA.
 
 ### 8.3 Anúncios
 
@@ -535,6 +539,7 @@ Os requisitos a seguir registram direções confirmadas ou itens obrigatórios d
 | REQ-F-019 | Quando o HP de Lunara chega a 0 em combate, Lunara perde e retorna ao último checkpoint. | Gameplay confirmado; HP máximo, estado restaurado e persistência do checkpoint pendentes. |
 | REQ-F-020 | A demo do Capítulo 1 se encerra quando Lunara encontra o Hat of Eternity. | Encerramento narrativo confirmado; apresentação e roteiro da cena pendentes. |
 | REQ-F-021 | Dicas do Hat, Análise de inimigos e menu/fluxo de meta-puzzles vinculado ao Hat não são jogáveis antes do encontro; entram apenas no jogo completo. | Corte de escopo da demo confirmado; alternativas de ajuda nos puzzles da demo pendentes. |
+| REQ-F-022 | A compra do jogo-base concede uso pessoal vinculado à plataforma/conta da loja; cada DLC paga exige o jogo-base na mesma plataforma/conta da loja. | Regra de produto confirmada; condições jurídicas finais, elegibilidade entre edições e termos da loja devem constar na EULA. |
 
 ### 11.2 Requisitos não funcionais e restrições de projeto
 
@@ -552,6 +557,7 @@ Os requisitos a seguir registram direções confirmadas ou itens obrigatórios d
 | REQ-NF-010 | O GDD deve especificar WCAG 2.2, contraste ≥4.5:1, remapeamento, suporte a daltonismo, reduced motion, legendas, fotossensibilidade e expansão de texto ≥30%. | Critérios do template; implementação/testes pendentes. |
 | REQ-NF-011 | O GDD deve definir QA por navegador/plataforma e meta crash-free ≥99%. | Critério do template; matriz e medição pendentes. |
 | REQ-NF-012 | O Capítulo 1 da demo deve ter duração-alvo de 15 min. | Meta de experiência confirmada; população, método de medição e tolerância pendentes. |
+| REQ-NF-013 | Cada asset próprio ou assistido por IA deve ter registro de autoria, origem, ferramenta/versão quando aplicável, direitos dos insumos e permissão de uso comercial antes da distribuição. | Política de produção confirmada; ferramentas/modelos e condições aplicáveis pendentes por asset. |
 
 ### 11.3 Matriz inicial de rastreabilidade
 
@@ -567,6 +573,7 @@ Os requisitos a seguir registram direções confirmadas ou itens obrigatórios d
 | MEC-008 — encontros aleatórios por contato | REQ-F-015, REQ-F-016 | **[PENDENTE]** BKL-### na Fase 5 | **[PENDENTE]** TST-### após definir regras de geração | Máximo de 5 por sala, contato que inicia combate, chance de 15% de encontro múltiplo e encontros de 2 ou 3 inimigos (máximo 3 por combate) confirmados; proporção entre esses grupos pendente. |
 | Demo do Capítulo 1 | REQ-F-005, REQ-F-020, REQ-F-021, REQ-NF-012 | **[PENDENTE]** BKL-### na Fase 5 | **[PENDENTE]** TST-### e playtest após definir medição/release | Prólogo de 15 min com 1 puzzle, 2 combates e encontro final com o Hat; objetivo despertar curiosidade. Tipo do puzzle, limite de encontros e método de medição pendentes. |
 | Save local/meta-persistência | REQ-F-006 | **[PENDENTE]** BKL-### após ADR de save | **[PENDENTE]** TST-### após definir esquema e migração | Direção confirmada; implementação pendente. |
+| Registro de direitos dos assets próprios/IA | REQ-NF-013 | **[PENDENTE]** BKL-### quando forem produzidos assets | **[PENDENTE]** TST/auditoria de saída antes da distribuição | Política de criação pelo responsável ou com assistência de IA confirmada; registro da ferramenta, termos e insumos obrigatório por asset. |
 
 ## 12. Premissas, Riscos Abertos e Perguntas Pendentes
 
@@ -590,7 +597,7 @@ Nenhuma premissa material de gameplay foi adicionada neste snapshot. Resumos nar
 
 ### Outros itens pendentes do Discovery e das fases seguintes
 
-- **Bloco E:** pixel art top-down 3/4 confirmada com referência visual de *OneShot* apenas para perspectiva; curiosidade e melancolia confirmadas para a demo. A cena de encontro com o Hat, narrativa completa, paleta, sprites/tiles, assets próprios e áudio permanecem pendentes.
+- **Bloco E:** pixel art top-down 3/4 confirmada com referência visual de *OneShot* apenas para perspectiva; curiosidade e melancolia confirmadas para a demo. Origem própria/assistência de IA definida para assets; ferramentas/modelos, termos comerciais das saídas, direitos dos insumos, cena do encontro, narrativa, paleta, assets específicos e áudio permanecem pendentes.
 - **Bloco F:** equipe de uma pessoa em dedicação integral e ausência de prazo fixo confirmadas; demo como prólogo de 15 min com 1 puzzle, 2 combates e encontro final com o Hat, para despertar curiosidade. Dicas, Análise e meta-puzzles vinculados ao Hat ficam para o jogo completo. Tipo do puzzle, tipos de inimigos, regra de geração dos dois combates, forma de medir duração, horas semanais exatas, orçamento e KPIs restantes pendentes.
 - **Fase 2:** Game Brief de 1 página e aprovação explícita.
 - **Fase 3:** ADRs técnicos, escolha do wrapper e decisões de integração/save.
@@ -614,7 +621,7 @@ Nenhuma premissa material de gameplay foi adicionada neste snapshot. Resumos nar
 
 ### C. Créditos e licenças
 
-**[PENDENTE]** Nenhum asset, música, fonte ou licença de terceiros foi escolhido neste ponto.
+**Modelo de direitos confirmado em 02/12/2026:** jogo comercial proprietário, sem licença aberta para código, documentação ou assets próprios do repositório; não criar licença aberta genérica. O jogo completo será Premium de compra única e expansões/DLCs serão pagas. O jogo-base concede uso pessoal vinculado à plataforma/conta da loja; cada DLC exige o jogo-base na mesma loja/conta. Redação jurídica da EULA e demais termos comerciais permanecem **[PENDENTE]**. Sobre `uploads/image-1.png`, o responsável declara deter os direitos da imagem e autoriza sua publicação no GitHub e redistribuição comercial; ela permanece somente como referência visual, não como asset selecionado para o build. A política de assets é criação pelo responsável do projeto ou com assistência de IA; ferramentas/modelos, termos comerciais das saídas, direitos dos insumos, inventário final de assets/fontes/áudio e créditos continuam **[PENDENTE]** para cada material antes de sua distribuição.
 
 ### D. Relatório de auditoria
 
