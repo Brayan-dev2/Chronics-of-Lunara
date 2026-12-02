@@ -7,6 +7,7 @@
 **Puzzle-RPG 2D em pixel art, top-down 3/4.** Lunara é transportada para outro mundo. A demo é um prólogo de 15 min com **1 puzzle e 2 combates**; termina quando Lunara encontra o **Hat of Eternity**. Seu foco é **despertar curiosidade**, com melancolia na atmosfera. No jogo completo, o chapéu senciente acompanha Lunara, oferece dicas e analisa inimigos; sabe que está dentro de um jogo.
 
 ## Público, plataforma e distribuição
+alteração
 
 - **Público:** 13–20 anos, fãs de jogos indie narrativos, puzzles e RPG; classificação indicativa pretendida **14+**, sujeita à revisão do conteúdo final.
 - **Demo:** gratuita, desktop web em 16:9, Capítulo 1 com **1 puzzle, 2 combates** e duração-alvo de **15 min**; publicação prevista no itch.io. Controles-alvo: teclado, mouse e gamepad.
